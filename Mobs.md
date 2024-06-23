@@ -48,3 +48,34 @@ Ascendants are fire wielders that roam the Nether. They will shoot various fireb
 
 ### Spawn
 Spawns anywhere in the Nether
+
+# Leviathan
+
+Leviathans are large sea creatures that swim in oceans. They will attack small fish and chomp any boats passing by.
+
+### Drops
+0-1 Leviathan Fin (+1 with Looting)
+1-3 Raw Cod
+
+### Spawn
+Spawns in Ocean biomes in the Overworld
+
+# Thundizard
+
+Thundizards are small lizards that will generally flee a player. They might also hit you with a thunderbolt if you try to engage.
+
+### Drops
+0-1 Lizard Tongue
+
+### Spawn
+Spawns in desert biomes in the Overworld
+
+# Mocker
+
+Mockers are mysterious entities that can copy and attack a player. The first player to get close to an untransformed Mocker will have their stats and equipment replicated.
+
+### Drops
+2% (Configurable) chance of dropping a piece of the cloned player's equipment
+
+### Spawn
+Spawns anywhere in the End
