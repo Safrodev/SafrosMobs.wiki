@@ -30,10 +30,21 @@ Spawns in swamp biomes in the Overworld
 
 # Flaphawk
 
-Flaphawks are large plants that ensnare prey that get to close.
+Flaphawks are large plants that will ensnare prey that get too close. They cannot be physically harmed while closed.
 
 ### Drops
 1 Leeching Spore
 
 ### Spawn
 Spawns in jungle and dark forest biomes
+
+# Ascendant
+
+Ascendants are fire wielders that roam the Nether. They will shoot various fireballs and burn you if you get too close.
+
+### Drops
+0-1 Blazing Sphere (+1 with Looting)
+0-2 Blaze Powder
+
+### Spawn
+Spawns anywhere in the Nether
